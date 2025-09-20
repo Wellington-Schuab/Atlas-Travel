@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Travel</title>
+    <link rel="shortcut icon" href="Imagens/Icone.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="ESTILO.CSS" rel="stylesheet">
+    <script src="Java_Script.js"></script>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root{
+            --primary: #1a1a1a;
+            --secondary: #d4af37;
+            --accent: #8b0000;
+            --light: #333;
+        }
+
+        body{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: var(--light);
+            color: var(--primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,h2,h3,h4{
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .container{
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn{
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0,3s ease;
+        }
+    </style>
+</head>
+<body>
+    <!--header-->
+    <header>
+        <div class="container header-container">
+            <div  class="logo">
+                <i class="fa-solid fa-compass"></i>
+                <h1>Atlas <span>Travel</span></h1>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobileMenu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!--Hero section-->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <h2>Momentos que ficam para sempre</h2>
+            <p>Na Travel, Planejamos experiências únicas para que cada destino se torne parte da sua história.</p>
+            <a href="#contact" class="btn">Descobrir destinos</a>
+        </div>
+    </section>
+    <!--Sobre-->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-litle">
+                <h2>Sobre</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>23 anos realizando sonhos pelo mundo</h3>
+                    <p>Fundada em 2002, a Atlas Travel nasceu da paixão por explorar novos destinos e criar experiências inesquecíveis. Nossa missão é tornar cada jornada única, unindo a confiança da tradição com a praticidade da modernidade.</p>
+                    <p>A Atlas Travel foi feita para atender ao seu desejo de conhecer o mundo, proporcionando momentos que elevam sua alegria e enriquecem sua vida.</p>
+                    <p>No coração da cidade, nosso espaço foi planejado para oferecer praticidade, atendimento personalizado e inspiração, criando o ponto de partida perfeito para a sua próxima aventura.</p>
+                    <a href="#services" class="btn">Nossos Serviços</a>
+                    <div class="about-image">
+                        <img src="Imagens/Sobre.jpg" alt="Conheça o Mundo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Serviços-->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-litle">
+                <h2>Tabela de Valores</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-cable-car"></i>
+                    </div>
+                    <h3>Explore o Brasil</h3>
+                    <p>Destinos dentro do Brasil, com roteiros completos e personalizados.</p>
+                    <div class="price">A partir de R$ 1.200 </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                       <i class="fa-solid fa-earth-americas"></i>
+                    </div>
+                    <h3>Mundo Sem Fronteiras</h3>
+                    <p>Viagens para os principais destinos do mundo, incluindo passagens e hospedagem.</p>
+                    <div class="price">A partir de R$ 4.500 </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                       <i class="fa-solid fa-plane-departure"></i>
+                    </div>
+                    <h3>Luxo & Conforto</h3>
+                    <p>Experiências de luxo com tudo incluso para quem busca conforto e exclusividade.</p>
+                    <div class="price">A partir de R$ 3.800 </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3>Momentos a Dois</h3>
+                    <p>Pacotes especiais para casais, com experiências memoráveis.</p>
+                    <div class="price">A partir de R$ 2.500</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-people-pulling"></i>
+                    </div>
+                    <h3>Juntos pelo Mundo</h3>
+                    <p>Roteiros para famílias, amigos ou grupos organizados.</p>
+                    <div class="price">A partir de R$ 1.800</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                    </div>
+                    <h3>Aventura sem Limites</h3>
+                    <p>Trilhas, esportes radicais, ecoturismo e destinos fora do comum.</p>
+                    <div class="price">A partir de R$ 1.500</div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossa Galeria</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria 1.jpg" alt="Explore o Mundo">
+                </div>
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria Estrada.jpg" alt="Paz">
+                </div>
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria Ponte.jpg" alt="Hístorias para toda vida">
+                </div>
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria Cidade.jpg" alt="Destinos que encantam">
+                </div>
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria Lago.jpg" alt="Explore o Mundo">
+                </div>
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria Castelo.jpg" alt="Sonho de infancia">
+                </div>
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria Rj.jpg" alt="Aventuras inesquecíveis">
+                </div>
+                <div class="gallery-item">
+                    <img src="Imagens/Galeria Foca.jpg" alt="Fofo">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Contato-->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Entre em contato</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Endereço</h4>
+                            <p>Rua Saraíva de Carvalho, 13 - QD 70 - Guaxindiba, São Gonçalo -<br>Rio de Janeiro, RJ</p>
+                        </div>
+                    </div>
+                    <div class="contact-iten">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Telefone</h4>
+                            <p>(21) 99295-7030</p>
+                        </div>
+                    </div>/
+                        <div class="contact-item">
+                            <div class="contact icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>Wellingtonschuab3@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Atendimento ao Cliente</h4>
+                                <p>Segunda a Sexta: 09h às 18h<br>Sábado: 09h às 14h<br>Domingo: Fechado<br>Atendimento online 24h: Solicite seu orçamento ou informações pelo nosso chat e e-mail.</p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="contact-form">
+                          <h3>Agende sua Viagem</h3>
+                          <form method="post">
+                            <div class="form-group">
+                                <input type="nome" name="nome" placeholder="DIGITE SEU NOME">
+                            </div>
+                            <div class="form-group">
+                                <input type="e-mail" name="email" placeholder="DIGITE SEU E-MAIL">
+                            </div>
+                            <div class="form-group">
+                                <input type="telefone" placeholder="DIGITE SEU TELEFONE">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="text" placeholder="SERVICO DESEJADO">
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="ENVIE SUA MENSAGEM"></textarea>
+                            </div>
+                            <button type="submit" class="btn">ENVIAR</BUtton>
+                          </form> 
+                    </div>
+            </div>
+        </div>
+    </section>
+    <!--Footer-->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <i class="fa-solid fa-compass"></i>
+                    <h1>Atlas <span>Travel</span></h1>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/zuck"> <i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/zuck/"> <i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/+5524992957030"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://x.com/elonmusk"> <i class="fab fa-twitter"></i>X</a>
+                </div>
+            </div>
+            <div class="copyright">
+               &copy;2025 Atlas Travel. Todos os direitos reservados
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
